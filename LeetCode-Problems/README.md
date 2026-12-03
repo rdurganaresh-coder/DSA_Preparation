@@ -5,7 +5,7 @@
 **Total Problems: 3595** (🟢 Easy: 883 | 🟡 Medium: 1867 | 🔴 Hard: 845)
 
 ## Table of Contents
-- [Trees & Tries (200)](../leetcode/docs/Trees%20&%20Tries/README.md)
+- [Trees & Tries (200)](../LeetCode-Problems/docs/Trees%20&%20Tries/README.md)
 - [Linked Lists (42)](../leetcode/docs/Linked%20Lists/README.md)
 - [Graphs & Shortest Path (148)](../leetcode/docs/Graphs%20%26%20Shortest%20Path/README.md)
 - [Heaps & Priority Queues (15)](../leetcode/docs/Heaps%20%26%20Priority%20Queues/README.md)
