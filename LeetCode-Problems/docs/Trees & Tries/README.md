@@ -6,45 +6,45 @@
 
 ### 🟢 Easy (37)
 
-| ID | Problem | Difficulty | Solution | Notes (MD) | Status |
-| :-: | :--- | :--- | :-: | :-: | :-: |
-| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 257 | [Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 270 | [Closest Binary Search Tree Value](https://leetcode.com/problems/closest-binary-search-tree-value/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 501 | [Find Mode in Binary Search Tree](https://leetcode.com/problems/find-mode-in-binary-search-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 530 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 559 | [Maximum Depth of N-ary Tree](https://leetcode.com/problems/maximum-depth-of-n-ary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 563 | [Binary Tree Tilt](https://leetcode.com/problems/binary-tree-tilt/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 589 | [N-ary Tree Preorder Traversal](https://leetcode.com/problems/n-ary-tree-preorder-traversal/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 590 | [N-ary Tree Postorder Traversal](https://leetcode.com/problems/n-ary-tree-postorder-traversal/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 617 | [Merge Two Binary Trees](https://leetcode.com/problems/merge-two-binary-trees/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 671 | [Second Minimum Node In a Binary Tree](https://leetcode.com/problems/second-minimum-node-in-a-binary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 783 | [Minimum Distance Between BST Nodes](https://leetcode.com/problems/minimum-distance-between-bst-nodes/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 872 | [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 897 | [Increasing Order Search Tree](https://leetcode.com/problems/increasing-order-search-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 965 | [Univalued Binary Tree](https://leetcode.com/problems/univalued-binary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 993 | [Cousins in Binary Tree](https://leetcode.com/problems/cousins-in-binary-tree/) | 🟢 Easy | — | — | <input type="checkbox"> |
-| 1022 | [Sum of Root To Leaf Binary Numbers](https://leetcode.com/problems/sum-of-root-to-leaf-binary-numbers/) | 🟢 Easy | — | [MD](1022-Sum%20of%20Root%20To%20Leaf%20Binary%20Numbers.md) | <input type="checkbox"> |
-| 1379 | [Find a Corresponding Node of a Binary Tree in a Clone of That Tree](https://leetcode.com/problems/find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/) | 🟢 Easy | — | [MD](1379-Find%20a%20Corresponding%20Node%20of%20a%20Binary%20Tree%20in%20a%20Clone%20of%20That%20Tree.md) | <input type="checkbox"> |
-| 2331 | [Evaluate Boolean Binary Tree](https://leetcode.com/problems/evaluate-boolean-binary-tree/) | 🟢 Easy | — | [MD](2331-Evaluate%20Boolean%20Binary%20Tree.md) | <input type="checkbox"> |
-| 2689 | [Extract Kth Character From The Rope Tree](https://leetcode.com/problems/extract-kth-character-from-the-rope-tree/) | 🟢 Easy | — | [MD](2689-Extract%20Kth%20Character%20From%20The%20Rope%20Tree.md) | <input type="checkbox"> |
+| ID | Problem | Difficulty | DSA Pattern | Solution | Notes (MD) | Status |
+| :-: | :--- | :--- | :--- | :-: | :-: | :-: |
+| 94 | [Binary Tree Inorder Traversal](https://leetcode.com) | 🟢 Easy | DFS (Inorder) / Stack | — | — | <input type="checkbox"> |
+| 100 | [Same Tree](https://leetcode.com) | 🟢 Easy | DFS (Tree Comparison) | — | — | <input type="checkbox"> |
+| 101 | [Symmetric Tree](https://leetcode.com) | 🟢 Easy | DFS (Mirror Check) / BFS | — | — | <input type="checkbox"> |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com) | 🟢 Easy | DFS (Bottom-Up) / BFS | — | — | <input type="checkbox"> |
+| 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com) | 🟢 Easy | Divide & Conquer / BST | — | — | <input type="checkbox"> |
+| 110 | [Balanced Binary Tree](https://leetcode.com) | 🟢 Easy | DFS (Bottom-Up Height) | — | — | <input type="checkbox"> |
+| 111 | [Minimum Depth of Binary Tree](https://leetcode.com) | 🟢 Easy | BFS (Shortest Path) / DFS | — | — | <input type="checkbox"> |
+| 144 | [Binary Tree Preorder Traversal](https://leetcode.com) | 🟢 Easy | DFS (Preorder) / Stack | — | — | <input type="checkbox"> |
+| 145 | [Binary Tree Postorder Traversal](https://leetcode.com) | 🟢 Easy | DFS (Postorder) / Stack | — | — | <input type="checkbox"> |
+| 222 | [Count Complete Tree Nodes](https://leetcode.com) | 🟢 Easy | Binary Search + Tree Height | — | — | <input type="checkbox"> |
+| 226 | [Invert Binary Tree](https://leetcode.com) | 🟢 Easy | DFS / BFS (Tree Modification) | — | — | <input type="checkbox"> |
+| 257 | [Binary Tree Paths](https://leetcode.com) | 🟢 Easy | DFS (Backtracking / Root-to-Leaf) | — | — | <input type="checkbox"> |
+| 270 | [Closest Binary Search Tree Value](https://leetcode.com) | 🟢 Easy | Binary Search on BST | — | — | <input type="checkbox"> |
+| 404 | [Sum of Left Leaves](https://leetcode.com) | 🟢 Easy | DFS (State Tracking) / BFS | — | — | <input type="checkbox"> |
+| 501 | [Find Mode in Binary Search Tree](https://leetcode.com) | 🟢 Easy | DFS (Inorder BST) | — | — | <input type="checkbox"> |
+| 530 | [Minimum Absolute Difference in BST](https://leetcode.com) | 🟢 Easy | DFS (Inorder BST) | — | — | <input type="checkbox"> |
+| 543 | [Diameter of Binary Tree](https://leetcode.com) | 🟢 Easy | DFS (Bottom-Up / Global Max) | — | — | <input type="checkbox"> |
+| 559 | [Maximum Depth of N-ary Tree](https://leetcode.com) | 🟢 Easy | DFS / BFS (N-ary) | — | — | <input type="checkbox"> |
+| 563 | [Binary Tree Tilt](https://leetcode.com) | 🟢 Easy | DFS (Postorder / Subtree Sum) | — | — | <input type="checkbox"> |
+| 572 | [Subtree of Another Tree](https://leetcode.com) | 🟢 Easy | DFS (Tree Matching) / Serialization | — | — | <input type="checkbox"> |
+| 589 | [N-ary Tree Preorder Traversal](https://leetcode.com) | 🟢 Easy | DFS (Preorder N-ary) / Stack | — | — | <input type="checkbox"> |
+| 590 | [N-ary Tree Postorder Traversal](https://leetcode.com) | 🟢 Easy | DFS (Postorder N-ary) / Stack | — | — | <input type="checkbox"> |
+| 617 | [Merge Two Binary Trees](https://leetcode.com) | 🟢 Easy | DFS (Simultaneous Traversal) | — | — | <input type="checkbox"> |
+| 637 | [Average of Levels in Binary Tree](https://leetcode.com) | 🟢 Easy | BFS (Level Order) | — | — | <input type="checkbox"> |
+| 653 | [Two Sum IV - Input is a BST](https://leetcode.com) | 🟢 Easy | DFS + HashSet / Inorder + Two Pointers | — | — | <input type="checkbox"> |
+| 671 | [Second Minimum Node In a Binary Tree](https://leetcode.com) | 🟢 Easy | DFS (Pruning) | — | — | <input type="checkbox"> |
+| 700 | [Search in a Binary Search Tree](https://leetcode.com) | 🟢 Easy | Binary Search on BST | — | — | <input type="checkbox"> |
+| 783 | [Minimum Distance Between BST Nodes](https://leetcode.com) | 🟢 Easy | DFS (Inorder BST) | — | — | <input type="checkbox"> |
+| 872 | [Leaf-Similar Trees](https://leetcode.com) | 🟢 Easy | DFS (Leaf Collection) | — | — | <input type="checkbox"> |
+| 897 | [Increasing Order Search Tree](https://leetcode.com) | 🟢 Easy | DFS (Inorder Relinking) | — | — | <input type="checkbox"> |
+| 938 | [Range Sum of BST](https://leetcode.com) | 🟢 Easy | DFS (BST Pruning) | — | — | <input type="checkbox"> |
+| 965 | [Univalued Binary Tree](https://leetcode.com) | 🟢 Easy | DFS / BFS | — | — | <input type="checkbox"> |
+| 993 | [Cousins in Binary Tree](https://leetcode.com) | 🟢 Easy | BFS (Level Order) / DFS (Depth + Parent) | — | — | <input type="checkbox"> |
+| 1022 | [Sum of Root To Leaf Binary Numbers](https://leetcode.com) | 🟢 Easy | DFS (Top-Down + Bit Manipulation) | — | [MD](1022-Sum%20of%20Root%20To%20Leaf%20Binary%20Numbers.md) | <input type="checkbox"> |
+| 1379 | [Find a Corresponding Node of a Binary Tree in a Clone of That Tree](https://leetcode.com) | 🟢 Easy | DFS (Simultaneous Traversal) | — | [MD](1379-Find%20a%20Corresponding%20Node%20of%20a%20Binary%20Tree%20in%20a%20Clone%20of%20That%20Tree.md) | <input type="checkbox"> |
+| 2331 | [Evaluate Boolean Binary Tree](https://leetcode.com) | 🟢 Easy | DFS (Postorder Evaluation) | — | [MD](2331-Evaluate%20Boolean%20Binary%20Tree.md) | <input type="checkbox"> |
+| 2689 | [Extract Kth Character From The Rope Tree](https://leetcode.com) | 🟢 Easy | DFS (Binary Search on Subtree Sizes) | — | [MD](2689-Extract%20Kth%20Character%20From%20The%20Rope%20Tree.md) | <input type="checkbox"> |
 
 [↑ Back to Top](#top)
 
