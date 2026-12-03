@@ -19,5 +19,5 @@
 - [Bit Manipulation & Math (200)](../leetcode/docs/Bit%20Manipulation%20%26%20Math/README.md)
 - [SQL & Database (182)](../leetcode/docs/SQL%20%26%20Database/README.md)
 - [Strings (282)](../leetcode/docs/Strings/README.md)
-- [Arrays, Hashing & Greedy (1614)](../leetcode/docs/Arrays%2C%20Hashing%20%26%20Greedy/README.md)
+- [Arrays, Hashing & Greedy (1614)](../LeetCode-Problems/docs/Arrays,%20Hashing%20&%20Greedy/README.md)
 
