@@ -223,4 +223,4 @@
 | 3515 | [Shortest Path in a Weighted Tree](https://leetcode.com/problems/shortest-path-in-a-weighted-tree/) | 🔴 Hard | Euler Tour + Fenwick Tree / Segment Tree / Offline Processing (DFS Order) | — | [MD](3515-Shortest%20Path%20in%20a%20Weighted%20Tree.md) | <input type="checkbox"> |
 | 3585 | [Find Weighted Median Node in Tree](https://leetcode.com/problems/find-weighted-median-node-in-tree/) | 🔴 Hard | DFS + Binary Lifting / Binary Search (Weighted Path) / Prefix Sum on Root Path | — | [MD](3585-Find%20Weighted%20Median%20Node%20in%20Tree.md) | <input type="checkbox"> |
 
-[← Back to All Categories](../D%3A%5CGithub%5CInterview_Preparation%5Cdsa_algorithms%5Cleetcode%5Cdocs%5Ccategorized_problemsupdated.md)
+[← Back to All Categories](../../README.md)

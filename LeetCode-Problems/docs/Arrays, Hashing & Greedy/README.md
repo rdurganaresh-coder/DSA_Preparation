@@ -1637,4 +1637,4 @@
 | 3562 | [Maximum Profit from Trading Stocks with Discounts](https://leetcode.com/problems/maximum-profit-from-trading-stocks-with-discounts/) | 🔴 Hard | Dynamic Programming (1D / 2D / Memoization) / Greedy / Recursion | — | [Maximum Profit from Trading Stocks with Discounts](3562-Maximum%20Profit%20from%20Trading%20Stocks%20with%20Discounts.md) | <input type="checkbox"> |
 | 3594 | [Minimum Time to Transport All Individuals](https://leetcode.com/problems/minimum-time-to-transport-all-individuals/) | 🔴 Hard | Greedy / Dynamic Programming / Binary Search on Answer | — | [Minimum Time to Transport All Individuals](3594-Minimum%20Time%20to%20Transport%20All%20Individuals.md) | <input type="checkbox"> |
 
-[← Back to All Categories](../categorized_problemsupdated.md)
+[← Back to All Categories](../../README.md)
