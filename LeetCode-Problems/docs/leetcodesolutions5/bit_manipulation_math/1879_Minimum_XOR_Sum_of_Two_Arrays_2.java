@@ -1,0 +1,48 @@
+import util.*;
+
+class Solution1879_Minimum_XOR_Sum_of_Two_Arrays_2 {
+    public int minimumXORSum(int[] nums1, int[] nums2) {
+        int n = nums1.length;
+        int[] f = new int[1 << n];
+        Arrays.fill(f, 1 << 30);
+        f[0] = 0;
+        for (int x : nums1) {
+            for (int j = (1 << n) - 1; j >= 0; --j) {
+                for (int k = 0; k < n; ++k) {
+                    if ((j >> k & 1) == 1) {
+                        f[j] = Math.min(f[j], f[j ^ (1 << k)] + (x ^ nums2[k]));
+                    }
+                }
+            }
+        }
+        return f[(1 << n) - 1];
+    }
+
+    // ===== Generated test cases (from the problem examples) =====
+    public static void main(String[] args) {
+        Solution1879_Minimum_XOR_Sum_of_Two_Arrays_2 _tcSol = new Solution1879_Minimum_XOR_Sum_of_Two_Arrays_2();
+        System.out.println("Test 1");
+        System.out.println("  Input   : " + "nums1 = [1,2], nums2 = [2,3]");
+        try {
+            int[] nums1 = new int[]{1, 2};
+            int[] nums2 = new int[]{2, 3};
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.minimumXORSum(nums1, nums2)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "2");
+        System.out.println();
+
+        System.out.println("Test 2");
+        System.out.println("  Input   : " + "nums1 = [1,0,3], nums2 = [5,3,4]");
+        try {
+            int[] nums1 = new int[]{1, 0, 3};
+            int[] nums2 = new int[]{5, 3, 4};
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.minimumXORSum(nums1, nums2)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "8");
+        System.out.println();
+    }
+}

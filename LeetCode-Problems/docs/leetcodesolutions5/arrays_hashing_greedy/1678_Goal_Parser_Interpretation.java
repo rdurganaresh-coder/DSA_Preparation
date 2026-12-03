@@ -1,0 +1,44 @@
+import util.*;
+
+class Solution1678_Goal_Parser_Interpretation {
+    public String interpret(String command) {
+        return command.replace("()", "o").replace("(al)", "al");
+    }
+
+    // ===== Generated test cases (from the problem examples) =====
+    public static void main(String[] args) {
+        Solution1678_Goal_Parser_Interpretation _tcSol = new Solution1678_Goal_Parser_Interpretation();
+        System.out.println("Test 1");
+        System.out.println("  Input   : " + "command = \"G()(al)\"");
+        try {
+            String command = "G()(al)";
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.interpret(command)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "\"Goal\"");
+        System.out.println();
+
+        System.out.println("Test 2");
+        System.out.println("  Input   : " + "command = \"G()()()()(al)\"");
+        try {
+            String command = "G()()()()(al)";
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.interpret(command)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "\"Gooooal\"");
+        System.out.println();
+
+        System.out.println("Test 3");
+        System.out.println("  Input   : " + "command = \"(al)G(al)()()G\"");
+        try {
+            String command = "(al)G(al)()()G";
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.interpret(command)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "\"alGalooG\"");
+        System.out.println();
+    }
+}

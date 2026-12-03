@@ -1,0 +1,48 @@
+import util.*;
+
+class Solution2335_Minimum_Amount_of_Time_to_Fill_Cups_2 {
+    public int fillCups(int[] amount) {
+        Arrays.sort(amount);
+        if (amount[0] + amount[1] <= amount[2]) {
+            return amount[2];
+        }
+        return (amount[0] + amount[1] + amount[2] + 1) / 2;
+    }
+
+    // ===== Generated test cases (from the problem examples) =====
+    public static void main(String[] args) {
+        Solution2335_Minimum_Amount_of_Time_to_Fill_Cups_2 _tcSol = new Solution2335_Minimum_Amount_of_Time_to_Fill_Cups_2();
+        System.out.println("Test 1");
+        System.out.println("  Input   : " + "amount = [1,4,2]");
+        try {
+            int[] amount = new int[]{1, 4, 2};
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.fillCups(amount)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "4");
+        System.out.println();
+
+        System.out.println("Test 2");
+        System.out.println("  Input   : " + "amount = [5,4,4]");
+        try {
+            int[] amount = new int[]{5, 4, 4};
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.fillCups(amount)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "7");
+        System.out.println();
+
+        System.out.println("Test 3");
+        System.out.println("  Input   : " + "amount = [5,0,0]");
+        try {
+            int[] amount = new int[]{5, 0, 0};
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.fillCups(amount)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "5");
+        System.out.println();
+    }
+}

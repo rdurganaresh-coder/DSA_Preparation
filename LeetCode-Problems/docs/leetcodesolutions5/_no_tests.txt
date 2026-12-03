@@ -1,0 +1,112 @@
+unsupported types (TreeNode getTargetCopy(...))	1379_Find_a_Corresponding_Node_of_a_Binary_Tree_in_a_Clone_of_That_Tree.java
+unsupported types (char getKthCharacter(...))	2689_Extract_Kth_Character_From_The_Rope_Tree.java
+unsupported types (List<TreeNode> getBinaryTrees(...))	0105_Construct_Binary_Tree_from_Preorder_and_Inorder_Traversal_2.java
+unsupported types (TreeNode lowestCommonAncestor(...))	0235_Lowest_Common_Ancestor_of_a_Binary_Search_Tree.java
+unsupported types (TreeNode lowestCommonAncestor(...))	0235_Lowest_Common_Ancestor_of_a_Binary_Search_Tree_2.java
+unsupported types (TreeNode lowestCommonAncestor(...))	0236_Lowest_Common_Ancestor_of_a_Binary_Tree.java
+unsupported types (TreeNode inorderSuccessor(...))	0285_Inorder_Successor_in_BST.java
+unsupported types (Node construct(...))	0427_Construct_Quad_Tree.java
+design problem with custom inputs	0449_Serialize_and_Deserialize_BST.java
+unsupported types (Node inorderSuccessor(...))	0510_Inorder_Successor_in_BST_II.java
+unsupported types (Node intersect(...))	0558_Logical_OR_of_Two_Binary_Grids_Represented_as_Quad_Trees.java
+unsupported types (List<Integer> distanceK(...))	0863_All_Nodes_Distance_K_in_Binary_Tree.java
+unsupported types (NodeCopy copyRandomBinaryTree(...))	1485_Clone_Binary_Tree_With_Random_Pointer.java
+unsupported types (Node findRoot(...))	1506_Find_Root_of_N_Ary_Tree.java
+design problem with custom inputs	1586_Binary_Search_Tree_Iterator_II.java
+design problem with custom inputs	1586_Binary_Search_Tree_Iterator_II_2.java
+unsupported types (TreeNode findNearestRightNode(...))	1602_Find_Nearest_Right_Node_in_Binary_Tree.java
+unsupported types (TreeNode findNearestRightNode(...))	1602_Find_Nearest_Right_Node_in_Binary_Tree_2.java
+unsupported types (boolean checkEquivalence(...))	1612_Check_If_Two_Expression_Trees_are_Equivalent.java
+unsupported types (boolean checkEquivalence(...))	1612_Check_If_Two_Expression_Trees_are_Equivalent_2.java
+design problem with custom inputs	1628_Design_an_Expression_Tree_With_Evaluate_Function.java
+unsupported types (TreeNode lowestCommonAncestor(...))	1644_Lowest_Common_Ancestor_of_a_Binary_Tree_II.java
+unsupported types (Node lowestCommonAncestor(...))	1650_Lowest_Common_Ancestor_of_a_Binary_Tree_III.java
+unsupported types (Node lowestCommonAncestor(...))	1650_Lowest_Common_Ancestor_of_a_Binary_Tree_III_2.java
+unsupported types (TreeNode correctBinaryTree(...))	1660_Correct_a_Binary_Tree.java
+unsupported types (Node flipBinaryTree(...))	1666_Change_the_Root_of_a_Binary_Tree.java
+unsupported types (TreeNode lowestCommonAncestor(...))	1676_Lowest_Common_Ancestor_of_a_Binary_Tree_IV.java
+design problem with custom inputs	0297_Serialize_and_Deserialize_Binary_Tree.java
+design problem with custom inputs	0428_Serialize_and_Deserialize_N_ary_Tree.java
+design problem with custom inputs	0431_Encode_N_ary_Tree_to_Binary_Tree.java
+unsupported types (boolean hasCycle(...))	0141_Linked_List_Cycle.java
+unsupported types (boolean hasCycle(...))	0141_Linked_List_Cycle_2.java
+unsupported types (ListNode detectCycle(...))	0142_Linked_List_Cycle_II.java
+unsupported types (void deleteNode(...))	0237_Delete_Node_in_a_Linked_List.java
+unsupported types (int getRandom(...))	0382_Linked_List_Random_Node.java
+unsupported types (void printLinkedListInReverse(...))	1265_Print_Immutable_Linked_List_in_Reverse.java
+unsupported types (int[] toArray(...))	3294_Convert_Doubly_Linked_List_to_Array_II.java
+unsupported types (int findShortestPath(...))	1778_Shortest_Path_in_a_Hidden_Grid.java
+unsupported types (int findShortestPath(...))	1810_Minimum_Path_Cost_in_a_Hidden_Grid.java
+design problem with custom inputs	1188_Design_Bounded_Blocking_Queue.java
+unsupported types (int removeDuplicates(...))	0026_Remove_Duplicates_from_Sorted_Array.java
+unsupported types (int removeDuplicates(...))	0080_Remove_Duplicates_from_Sorted_Array_II.java
+design problem with custom inputs	0281_Zigzag_Iterator.java
+design problem with custom inputs	0284_Peeking_Iterator.java
+design problem with custom inputs	0341_Flatten_Nested_List_Iterator.java
+unsupported types (int rand10(...))	0470_Implement_Rand10_Using_Rand7.java
+unsupported types (int findPattern(...))	3023_Find_Pattern_in_Infinite_Stream_I.java
+design problem with custom inputs	3391_Design_a_3D_Binary_Matrix_with_Efficient_Layer_Tracking.java
+unsupported types (int[] pick(...))	0497_Random_Point_in_Non_overlapping_Rectangles.java
+unsupported types (int[] flip(...))	0519_Random_Flip_Matrix.java
+unsupported types (int countShips(...))	1274_Number_of_Ships_in_a_Rectangle.java
+unsupported types (int[] sortByBits(...))	1356_Sort_Integers_by_The_Number_of_1_Bits.java
+unsupported types (List<List<Integer>> findSolution(...))	1237_Find_Positive_Integer_Solution_for_a_Given_Equation.java
+unsupported types (List<List<Integer>> findSolution(...))	1237_Find_Positive_Integer_Solution_for_a_Given_Equation_2.java
+unsupported types (int getIndex(...))	1533_Find_the_Index_of_the_Large_Integer.java
+unsupported types (int getImportance(...))	0690_Employee_Importance.java
+design problem with custom inputs	1570_Dot_Product_of_Two_Sparse_Vectors.java
+unsupported types (int read(...))	0157_Read_N_Characters_Given_Read4.java
+design problem with custom inputs	0271_Encode_and_Decode_Strings.java
+unsupported types (String smallestStringWithSwaps(...))	1202_Smallest_String_With_Swaps.java
+unsupported types (int maxFont(...))	1618_Maximum_Font_to_Fit_a_Sentence_in_a_Screen.java
+unsupported types (int read(...))	0158_Read_N_Characters_Given_read4_II_Call_Multiple_Times.java
+design problem with custom inputs	2227_Encrypt_and_Decrypt_Strings.java
+unsupported types (int removeElement(...))	0027_Remove_Element.java
+unsupported types (ListNode getIntersectionNode(...))	0160_Intersection_of_Two_Linked_Lists.java
+unsupported types (int firstBadVersion(...))	0278_First_Bad_Version.java
+unsupported types (int guessNumber(...))	0374_Guess_Number_Higher_or_Lower.java
+design problem with custom inputs	1114_Print_in_Order.java
+no public instance method	1185_Day_of_the_Week.java
+design problem with custom inputs	1279_Traffic_Light_Controlled_Intersection.java
+unsupported types (boolean isThree(...))	1952_Three_Divisors.java
+unsupported types (boolean isThree(...))	1952_Three_Divisors_2.java
+unsupported types (int houseCount(...))	2728_Count_Houses_in_a_Circular_Street.java
+unsupported types (Node copyRandomList(...))	0138_Copy_List_with_Random_Pointer.java
+unsupported types (Node copyRandomList(...))	0138_Copy_List_with_Random_Pointer_2.java
+unsupported types (int findCelebrity(...))	0277_Find_the_Celebrity.java
+unsupported types (boolean isAdditiveNumber(...))	0306_Additive_Number.java
+unsupported types (int depthSum(...))	0339_Nested_List_Weight_Sum.java
+unsupported types (int depthSumInverse(...))	0364_Nested_List_Weight_Sum_II.java
+unsupported types (int[] reset(...))	0384_Shuffle_an_Array.java
+unsupported types (NestedInteger deserialize(...))	0385_Mini_Parser.java
+unsupported types (NestedInteger deserialize(...))	0385_Mini_Parser_2.java
+unsupported types (int pick(...))	0398_Random_Pick_Index.java
+unsupported types (double[] randPoint(...))	0478_Generate_Random_Point_in_a_Circle.java
+unsupported types (int pickIndex(...))	0528_Random_Pick_with_Weight.java
+design problem with custom inputs	0535_Encode_and_Decode_TinyURL.java
+unsupported types (int search(...))	0702_Search_in_a_Sorted_Array_of_Unknown_Size.java
+unsupported types (String baseNeg2(...))	1017_Convert_to_Base_2.java
+design problem with custom inputs	1115_Print_FooBar_Alternately.java
+design problem with custom inputs	1116_Print_Zero_Even_Odd.java
+design problem with custom inputs	1117_Building_H2O.java
+design problem with custom inputs	1195_Fizz_Buzz_Multithreaded.java
+unsupported types (List<String> crawl(...))	1236_Web_Crawler.java
+unsupported types (List<Integer> numOfBurgers(...))	1276_Number_of_Burgers_with_No_Waste_of_Ingredients.java
+unsupported types (int leftMostColumnWithOne(...))	1428_Leftmost_Column_with_at_Least_a_One.java
+unsupported types (int guessMajority(...))	1538_Guess_the_Majority_in_a_Hidden_Array.java
+design problem with custom inputs	1600_Throne_Inheritance.java
+design problem with custom inputs	1600_Throne_Inheritance_2.java
+unsupported types (PolyNode addPoly(...))	1634_Add_Two_Polynomials_Represented_as_Linked_Lists.java
+unsupported types (int[][] differenceOfDistinctValues(...))	2711_Difference_of_Number_of_Distinct_Values_on_Diagonals.java
+unsupported types (int numberOfCategories(...))	2782_Number_of_Unique_Categories.java
+unsupported types (int countBlocks(...))	2936_Number_of_Equal_Numbers_Blocks.java
+unsupported types (int countBlocks(...))	2936_Number_of_Equal_Numbers_Blocks_2.java
+unsupported types (void computeLPS(...))	3006_Find_Beautiful_Indices_in_the_Given_Array_I.java
+unsupported types (int findNumber(...))	3064_Guess_the_Number_Using_Bitwise_Questions_I.java
+no examples found	3094_Guess_the_Number_Using_Bitwise_Questions_II.java
+unsupported types (void cleanRoom(...))	0489_Robot_Room_Cleaner.java
+unsupported types (int pick(...))	0710_Random_Pick_with_Blacklist.java
+unsupported types (int findInMountainArray(...))	1095_Find_in_Mountain_Array.java
+unsupported types (int houseCount(...))	2753_Count_Houses_in_a_Circular_Street_II.java
+unsupported types (void computeLPS(...))	3008_Find_Beautiful_Indices_in_the_Given_Array_II.java
+unsupported types (int compareTo(...))	3510_Minimum_Pair_Removal_to_Sort_Array_II.java

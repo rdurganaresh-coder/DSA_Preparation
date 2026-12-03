@@ -1,0 +1,51 @@
+import util.*;
+
+class Solution0798_Smallest_Rotation_with_Highest_Score {
+    public int bestRotation(int[] nums) {
+        int n = nums.length;
+        int[] d = new int[n];
+        for (int i = 0; i < n; ++i) {
+            int l = (i + 1) % n;
+            int r = (n + i + 1 - nums[i]) % n;
+            ++d[l];
+            --d[r];
+        }
+        int mx = -1;
+        int s = 0;
+        int ans = n;
+        for (int k = 0; k < n; ++k) {
+            s += d[k];
+            if (s > mx) {
+                mx = s;
+                ans = k;
+            }
+        }
+        return ans;
+    }
+
+    // ===== Generated test cases (from the problem examples) =====
+    public static void main(String[] args) {
+        Solution0798_Smallest_Rotation_with_Highest_Score _tcSol = new Solution0798_Smallest_Rotation_with_Highest_Score();
+        System.out.println("Test 1");
+        System.out.println("  Input   : " + "nums = [2,3,1,4,0]");
+        try {
+            int[] nums = new int[]{2, 3, 1, 4, 0};
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.bestRotation(nums)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "3");
+        System.out.println();
+
+        System.out.println("Test 2");
+        System.out.println("  Input   : " + "nums = [1,3,0,2,4]");
+        try {
+            int[] nums = new int[]{1, 3, 0, 2, 4};
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.bestRotation(nums)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "0");
+        System.out.println();
+    }
+}

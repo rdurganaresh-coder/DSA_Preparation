@@ -1,0 +1,49 @@
+import util.*;
+
+class Solution0692_Top_K_Frequent_Words {
+    public List<String> topKFrequent(String[] words, int k) {
+        Map<String, Integer> cnt = new HashMap<>();
+        for (String w : words) {
+            cnt.merge(w, 1, Integer::sum);
+        }
+        Arrays.sort(words, (a, b) -> {
+            int c1 = cnt.get(a), c2 = cnt.get(b);
+            return c1 == c2 ? a.compareTo(b) : c2 - c1;
+        });
+        List<String> ans = new ArrayList<>();
+        for (int i = 0; i < words.length && ans.size() < k; ++i) {
+            if (i == 0 || !words[i].equals(words[i - 1])) {
+                ans.add(words[i]);
+            }
+        }
+        return ans;
+    }
+
+    // ===== Generated test cases (from the problem examples) =====
+    public static void main(String[] args) {
+        Solution0692_Top_K_Frequent_Words _tcSol = new Solution0692_Top_K_Frequent_Words();
+        System.out.println("Test 1");
+        System.out.println("  Input   : " + "words = [\"i\",\"love\",\"leetcode\",\"i\",\"love\",\"coding\"], k = 2");
+        try {
+            String[] words = new String[]{"i", "love", "leetcode", "i", "love", "coding"};
+            int k = 2;
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.topKFrequent(words, k)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "[\"i\",\"love\"]");
+        System.out.println();
+
+        System.out.println("Test 2");
+        System.out.println("  Input   : " + "words = [\"the\",\"day\",\"is\",\"sunny\",\"the\",\"the\",\"the\",\"sunny\",\"is\",\"is\"], k = 4");
+        try {
+            String[] words = new String[]{"the", "day", "is", "sunny", "the", "the", "the", "sunny", "is", "is"};
+            int k = 4;
+            System.out.println("  Output  : " + LeetCodeUtils.show(_tcSol.topKFrequent(words, k)));
+        } catch (Throwable e) {
+            System.out.println("  Output  : ERROR " + e);
+        }
+        System.out.println("  Expected: " + "[\"the\",\"is\",\"sunny\",\"day\"]");
+        System.out.println();
+    }
+}

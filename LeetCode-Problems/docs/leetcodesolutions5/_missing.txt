@@ -1,0 +1,499 @@
+608	Tree Node	trees_tries
+3054	Binary Tree Nodes	trees_tries
+3593	Minimum Increments to Equalize Leaf Paths	trees_tries
+1516	Move Sub-Tree of N-Ary Tree	trees_tries
+1597	Build Binary Expression Tree From Infix Expression	trees_tries
+1932	Merge BSTs to Create Single BST	trees_tries
+2005	Subtree Removal Game with Fibonacci Tree	trees_tries
+2277	Closest Node to Path in Tree	trees_tries
+3515	Shortest Path in a Weighted Tree	trees_tries
+613	Shortest Distance in a Line	graphs_shortest_path
+2987	Find Expensive Cities	graphs_shortest_path
+3198	Find Cities in Each State	graphs_shortest_path
+612	Shortest Distance in a Plane	graphs_shortest_path
+785	Is Graph Bipartite?	graphs_shortest_path
+2314	The First Day of the Maximum Recorded Degree in Each City	graphs_shortest_path
+2783	Flight Occupancy and Waitlist Analysis	graphs_shortest_path
+2984	Find Peak Calling Hours for Each City	graphs_shortest_path
+3328	Find Cities in Each State II	graphs_shortest_path
+3393	Count Paths With the Given XOR Value	graphs_shortest_path
+3419	Minimize the Maximum Edge Weight of Graph	graphs_shortest_path
+3543	Maximum Weighted K-Edge Path	graphs_shortest_path
+2793	Status of Flight Tickets	graphs_shortest_path
+3288	Length of the Longest Increasing Path	graphs_shortest_path
+3425	Longest Special Path	graphs_shortest_path
+3486	Longest Special Path II	graphs_shortest_path
+3530	Maximum Profit from Valid Topological Order in DAG	graphs_shortest_path
+3547	Maximum Sum of Edge Values in a Graph	graphs_shortest_path
+3553	Minimum Weighted Subgraph With the Required Paths II	graphs_shortest_path
+3451	Find Invalid IP Addresses	backtracking
+3470	Permutations IV	backtracking
+1988	Find Cutoff Score for Each School	dynamic_programming
+3050	Pizza Toppings Cost Analysis	dynamic_programming
+3409	Longest Subsequence With Decreasing Adjacent Difference	dynamic_programming
+3413	Maximum Coins From K Consecutive Bags	dynamic_programming
+3429	Paint House IV	dynamic_programming
+3469	Find Minimum Cost to Remove Array Elements	dynamic_programming
+3592	Inverse Coin Change	dynamic_programming
+2030	Smallest K-Length Subsequence With Occurrences of a Letter	dynamic_programming
+3139	Minimum Cost to Equalize Array	dynamic_programming
+3441	Minimum Cost Good Caption	dynamic_programming
+3449	Maximize the Minimum Game Score	dynamic_programming
+3500	Minimum Cost to Divide Array Into Subarrays	dynamic_programming
+3575	Maximum Good Subtree Score	dynamic_programming
+2726	Calculator with Method Chaining	stacks_queues
+1756	Design Most Recently Used Queue	stacks_queues
+770	Basic Calculator IV	stacks_queues
+603	Consecutive Available Seats	sliding_window_two_pointers
+1576	Replace All ?'s to Avoid Consecutive Repeating Characters	sliding_window_two_pointers
+3415	Find Products with Three Consecutive Digits	sliding_window_two_pointers
+180	Consecutive Numbers	sliding_window_two_pointers
+1709	Biggest Window Between Visits	sliding_window_two_pointers
+2292	Products With Three or More Orders in Two Consecutive Years	sliding_window_two_pointers
+3140	Consecutive Available Seats II	sliding_window_two_pointers
+3434	Maximum Frequency After Subarray Operation	sliding_window_two_pointers
+3458	Select K Disjoint Special Substrings	sliding_window_two_pointers
+3473	Sum of K Subarrays With Length at Least M	sliding_window_two_pointers
+3529	Count Cells in Overlapping Horizontal and Vertical Substrings	sliding_window_two_pointers
+3557	Find Maximum Number of Non Intersecting Substrings	sliding_window_two_pointers
+3589	Count Prime-Gap Balanced Subarrays	sliding_window_two_pointers
+2701	Consecutive Transactions with Increasing Amounts	sliding_window_two_pointers
+2752	Customers with Maximum Number of Transactions on Consecutive Days	sliding_window_two_pointers
+2949	Count Beautiful Substrings II	sliding_window_two_pointers
+3061	Calculate Trapping Rain Water	sliding_window_two_pointers
+3260	Find the Largest Palindrome Divisible by K	sliding_window_two_pointers
+3303	Find the Occurrence of First Almost Equal Substring	sliding_window_two_pointers
+3410	Maximize Subarray Sum After Removing All Occurrences of One Element	sliding_window_two_pointers
+3448	Count Substrings Divisible By Last Digit	sliding_window_two_pointers
+3526	Range XOR Queries with Subarray Reversals	sliding_window_two_pointers
+2020	Number of Accounts That Did Not Stream	design_data_structures
+2622	Cache With Time Limit	design_data_structures
+631	Design Excel Sum Formula	design_data_structures
+2102	Sequentially Ordinal Rank Tracker	design_data_structures
+2254	Design Video Sharing Platform	design_data_structures
+2650	Design Cancellable Function	design_data_structures
+3037	Find Pattern in Infinite Stream II	design_data_structures
+610	Triangle Judgement	matrices_grids
+1459	Rectangles Area	matrices_grids
+2675	Array of Objects to Matrix	matrices_grids
+3382	Maximum Area Rectangle With Point Constraints II	matrices_grids
+2803	Factorial Generator	bit_manipulation_math
+949	Largest Time for Given Digits	bit_manipulation_math
+3463	Check If Digits Are Equal in String After Operations II	bit_manipulation_math
+3519	Count Numbers with Non-Decreasing Digits	bit_manipulation_math
+3569	Maximize Count of Distinct Primes After Split	bit_manipulation_math
+181	Employees Earning More Than Their Managers	sql_database
+183	Customers Who Never Order	sql_database
+577	Employee Bonus	sql_database
+584	Find Customer Referee	sql_database
+586	Customer Placing the Largest Number of Orders	sql_database
+596	Classes With at Least 5 Students	sql_database
+607	Sales Person	sql_database
+620	Not Boring Movies	sql_database
+627	Swap Salary	sql_database
+1068	Product Sales Analysis I	sql_database
+1069	Product Sales Analysis II	sql_database
+1075	Project Employees I	sql_database
+1076	Project Employees II	sql_database
+1082	Sales Analysis I	sql_database
+1083	Sales Analysis II	sql_database
+1084	Sales Analysis III	sql_database
+1141	User Activity for the Past 30 Days I	sql_database
+1142	User Activity for the Past 30 Days II	sql_database
+1179	Reformat Department Table	sql_database
+1280	Students and Examinations	sql_database
+1327	List the Products Ordered in a Period	sql_database
+1350	Students With Invalid Departments	sql_database
+1378	Replace Employee ID With The Unique Identifier	sql_database
+1484	Group Sold Products By The Date	sql_database
+1495	Friendly Movies Streamed Last Month	sql_database
+1511	Customer Order Frequency	sql_database
+1517	Find Users With Valid E-Mails	sql_database
+1543	Fix Product Name Format	sql_database
+1565	Unique Orders and Customers Per Month	sql_database
+1571	Warehouse Manager	sql_database
+1581	Customer Who Visited but Did Not Make Any Transactions	sql_database
+1587	Bank Account Summary II	sql_database
+1607	Sellers With No Sales	sql_database
+1633	Percentage of Users Attended a Contest	sql_database
+1667	Fix Names in a Table	sql_database
+1677	Product's Worth Over Invoices	sql_database
+1683	Invalid Tweets	sql_database
+1729	Find Followers Count	sql_database
+1731	The Number of Employees Which Report to Each Employee	sql_database
+1741	Find Total Time Spent by Each Employee	sql_database
+1757	Recyclable and Low Fat Products	sql_database
+1777	Product's Price for Each Store	sql_database
+1789	Primary Department for Each Employee	sql_database
+1795	Rearrange Products Table	sql_database
+1821	Find Customers With Positive Revenue this Year	sql_database
+1890	The Latest Login in 2020	sql_database
+1939	Users That Actively Request Confirmation Messages	sql_database
+1965	Employees With Missing Information	sql_database
+1978	Employees Whose Manager Left the Company	sql_database
+2082	The Number of Rich Customers	sql_database
+2205	The Number of Users That Are Eligible for Discount	sql_database
+2230	The Users That Are Eligible for Discount	sql_database
+2329	Product Sales Analysis V	sql_database
+2339	All the Matches of the League	sql_database
+2377	Sort the Olympic Table	sql_database
+2668	Find Latest Salaries	sql_database
+2853	Highest Salaries Difference	sql_database
+3150	Invalid Tweets II	sql_database
+3246	Premier League Table Ranking	sql_database
+3465	Find Products with Valid Serial Numbers	sql_database
+176	Second Highest Salary	sql_database
+177	Nth Highest Salary	sql_database
+178	Rank Scores	sql_database
+184	Department Highest Salary	sql_database
+570	Managers with at Least 5 Direct Reports	sql_database
+580	Count Student Number in Departments	sql_database
+614	Second Degree Follower	sql_database
+1045	Customers Who Bought All Products	sql_database
+1070	Product Sales Analysis III	sql_database
+1077	Project Employees III	sql_database
+1107	New Users Daily Count	sql_database
+1112	Highest Grade For Each Student	sql_database
+1164	Product Price at a Given Date	sql_database
+1341	Movie Rating	sql_database
+1364	Number of Trusted Contacts of a Customer	sql_database
+1398	Customers Who Bought Products A and B but Not C	sql_database
+1445	Apples & Oranges	sql_database
+1454	Active Users	sql_database
+1468	Calculate Salaries	sql_database
+1532	The Most Recent Three Orders	sql_database
+1549	The Most Recent Orders for Each Product	sql_database
+1555	Bank Account Summary	sql_database
+1596	The Most Frequently Ordered Products for Each Customer	sql_database
+1747	Leetflex Banned Accounts	sql_database
+1841	League Statistics	sql_database
+1843	Suspicious Bank Accounts	sql_database
+1867	Orders With Maximum Quantity Above Average	sql_database
+1875	Group Employees of the Same Salary	sql_database
+1907	Count Salary Categories	sql_database
+1951	All the Pairs With the Maximum Number of Common Followers	sql_database
+2066	Account Balance	sql_database
+2084	Drop Type 1 Orders for Customers With Type 0 Orders	sql_database
+2228	Users With Two Purchases Within Seven Days	sql_database
+2308	Arrange Table by Gender	sql_database
+2324	Product Sales Analysis IV	sql_database
+2388	Change Null Values in a Table to the Previous Value	sql_database
+2394	Employees With Deductions	sql_database
+2688	Find Active Users	sql_database
+2893	Calculate Orders Within Each Interval	sql_database
+2988	Manager of the Largest Department	sql_database
+3182	Find Top Scoring Students	sql_database
+3204	Bitwise User Permissions Analysis	sql_database
+3230	Customer Purchasing Behavior Analysis	sql_database
+3252	Premier League Table Ranking II	sql_database
+3293	Calculate Product Final Price	sql_database
+3322	Premier League Table Ranking III	sql_database
+3338	Second Highest Salary II	sql_database
+3421	Find Students Who Improved	sql_database
+3521	Find Product Recommendation Pairs	sql_database
+3564	Seasonal Sales Analysis	sql_database
+3580	Find Consistently Improving Employees	sql_database
+185	Department Top Three Salaries	sql_database
+262	Trips and Users	sql_database
+569	Median Employee Salary	sql_database
+579	Find Cumulative Salary of an Employee	sql_database
+615	Average Salary: Departments VS Company	sql_database
+618	Students Report By Geography	sql_database
+1127	User Purchase Platform	sql_database
+1384	Total Sales Amount by Year	sql_database
+1412	Find the Quiet Students in All Exams	sql_database
+1479	Sales by Day of the Week	sql_database
+2252	Dynamic Pivoting of a Table	sql_database
+2253	Dynamic Unpivoting of a Table	sql_database
+2474	Customers With Strictly Increasing Purchases	sql_database
+3057	Employees Project Allocation	sql_database
+3060	User Activities within Time Bounds	sql_database
+3156	Employee Task Duration and Concurrent Tasks	sql_database
+3188	Find Top Scoring Students II	sql_database
+3509	Maximum Product of Subsequences With an Alternating Sum Equal to K	sql_database
+1071	Greatest Common Divisor of Strings	strings
+1816	Truncate Sentence	strings
+2796	Repeat String	strings
+192	Word Frequency	strings
+1393	Capital Gain/Loss	strings
+2633	Convert Object to JSON String	strings
+411	Minimum Unique Word Abbreviation	strings
+843	Guess the Word	strings
+1397	Find All Good Strings	strings
+2060	Check if an Original String Exists Given Two Encoded Strings	strings
+2759	Convert JSON String to Object	strings
+3389	Minimum Operations to Make Character Frequencies Equal	strings
+3563	Lexicographically Smallest String After Adjacent Removals	strings
+175	Combine Two Tables	arrays_hashing_greedy
+182	Duplicate Emails	arrays_hashing_greedy
+193	Valid Phone Numbers	arrays_hashing_greedy
+195	Tenth Line	arrays_hashing_greedy
+196	Delete Duplicate Emails	arrays_hashing_greedy
+197	Rising Temperature	arrays_hashing_greedy
+500	Keyboard Row	arrays_hashing_greedy
+511	Game Play Analysis I	arrays_hashing_greedy
+512	Game Play Analysis II	arrays_hashing_greedy
+595	Big Countries	arrays_hashing_greedy
+597	Friend Requests I: Overall Acceptance Rate	arrays_hashing_greedy
+619	Biggest Single Number	arrays_hashing_greedy
+1050	Actors and Directors Who Cooperated At Least Three Times	arrays_hashing_greedy
+1113	Reported Posts	arrays_hashing_greedy
+1148	Article Views I	arrays_hashing_greedy
+1173	Immediate Food Delivery I	arrays_hashing_greedy
+1211	Queries Quality and Percentage	arrays_hashing_greedy
+1241	Number of Comments per Post	arrays_hashing_greedy
+1251	Average Selling Price	arrays_hashing_greedy
+1294	Weather Type in Each Country	arrays_hashing_greedy
+1303	Find the Team Size	arrays_hashing_greedy
+1322	Ads Performance	arrays_hashing_greedy
+1407	Top Travellers	arrays_hashing_greedy
+1421	NPV Queries	arrays_hashing_greedy
+1435	Create a Session Bar Chart	arrays_hashing_greedy
+1527	Patients With a Condition	arrays_hashing_greedy
+1560	Most Visited Sector in a Circular Track	arrays_hashing_greedy
+1623	All Valid Triplets That Can Represent a Country	arrays_hashing_greedy
+1661	Average Time of Process per Machine	arrays_hashing_greedy
+1693	Daily Leads and Partners	arrays_hashing_greedy
+1809	Ad-Free Sessions	arrays_hashing_greedy
+1853	Convert Date Format	arrays_hashing_greedy
+1873	Calculate Special Bonus	arrays_hashing_greedy
+2026	Low-Quality Problems	arrays_hashing_greedy
+2072	The Winner University	arrays_hashing_greedy
+2356	Number of Unique Subjects Taught by Each Teacher	arrays_hashing_greedy
+2480	Form a Chemical Bond	arrays_hashing_greedy
+2504	Concatenate the Name and the Profession	arrays_hashing_greedy
+2619	Array Prototype Last	arrays_hashing_greedy
+2620	Counter	arrays_hashing_greedy
+2621	Sleep	arrays_hashing_greedy
+2626	Array Reduce Transformation	arrays_hashing_greedy
+2629	Function Composition	arrays_hashing_greedy
+2634	Filter Elements from Array	arrays_hashing_greedy
+2635	Apply Transform Over Each Element in Array	arrays_hashing_greedy
+2648	Generate Fibonacci Sequence	arrays_hashing_greedy
+2665	Counter II	arrays_hashing_greedy
+2666	Allow One Function Call	arrays_hashing_greedy
+2667	Create Hello World Function	arrays_hashing_greedy
+2669	Count Artist Occurrences On Spotify Ranking List	arrays_hashing_greedy
+2677	Chunk Array	arrays_hashing_greedy
+2687	Bikes Last Time Used	arrays_hashing_greedy
+2690	Infinite Method Object	arrays_hashing_greedy
+2695	Array Wrapper	arrays_hashing_greedy
+2703	Return Length of Arguments Passed	arrays_hashing_greedy
+2704	To Be Or Not To Be	arrays_hashing_greedy
+2715	Timeout Cancellation	arrays_hashing_greedy
+2723	Add Two Promises	arrays_hashing_greedy
+2724	Sort By	arrays_hashing_greedy
+2725	Interval Cancellation	arrays_hashing_greedy
+2727	Is Object Empty	arrays_hashing_greedy
+2758	Next Day	arrays_hashing_greedy
+2774	Array Upper Bound	arrays_hashing_greedy
+2794	Create Object from Two Arrays	arrays_hashing_greedy
+2797	Partial Function with Placeholders	arrays_hashing_greedy
+2804	Array Prototype ForEach	arrays_hashing_greedy
+2822	Inversion of Object	arrays_hashing_greedy
+2837	Total Traveled Distance	arrays_hashing_greedy
+2877	Create a DataFrame from List	arrays_hashing_greedy
+2878	Get the Size of a DataFrame	arrays_hashing_greedy
+2879	Display the First Three Rows	arrays_hashing_greedy
+2880	Select Data	arrays_hashing_greedy
+2881	Create a New Column	arrays_hashing_greedy
+2882	Drop Duplicate Rows	arrays_hashing_greedy
+2883	Drop Missing Data	arrays_hashing_greedy
+2884	Modify Columns	arrays_hashing_greedy
+2885	Rename Columns	arrays_hashing_greedy
+2886	Change Data Type	arrays_hashing_greedy
+2887	Fill Missing Data	arrays_hashing_greedy
+2888	Reshape Data: Concatenate	arrays_hashing_greedy
+2889	Reshape Data: Pivot	arrays_hashing_greedy
+2890	Reshape Data: Melt	arrays_hashing_greedy
+2891	Method Chaining	arrays_hashing_greedy
+2985	Calculate Compressed Mean	arrays_hashing_greedy
+2990	Loan Types	arrays_hashing_greedy
+3051	Find Candidates for Data Scientist Position	arrays_hashing_greedy
+3053	Classifying Triangles by Lengths	arrays_hashing_greedy
+3059	Find All Unique Email Domains	arrays_hashing_greedy
+3172	Second Day Verification	arrays_hashing_greedy
+3358	Books with NULL Ratings	arrays_hashing_greedy
+3436	Find Valid Emails	arrays_hashing_greedy
+3570	Find Books with No Available Copies	arrays_hashing_greedy
+194	Transpose File	arrays_hashing_greedy
+534	Game Play Analysis III	arrays_hashing_greedy
+550	Game Play Analysis IV	arrays_hashing_greedy
+574	Winning Candidate	arrays_hashing_greedy
+578	Get Highest Answer Rate Question	arrays_hashing_greedy
+585	Investments in 2016	arrays_hashing_greedy
+602	Friend Requests II: Who Has the Most Friends	arrays_hashing_greedy
+626	Exchange Seats	arrays_hashing_greedy
+751	IP to CIDR	arrays_hashing_greedy
+957	Prison Cells After N Days	arrays_hashing_greedy
+1098	Unpopular Books	arrays_hashing_greedy
+1126	Active Businesses	arrays_hashing_greedy
+1132	Reported Posts II	arrays_hashing_greedy
+1149	Article Views II	arrays_hashing_greedy
+1158	Market Analysis I	arrays_hashing_greedy
+1174	Immediate Food Delivery II	arrays_hashing_greedy
+1193	Monthly Transactions I	arrays_hashing_greedy
+1204	Last Person to Fit in the Bus	arrays_hashing_greedy
+1205	Monthly Transactions II	arrays_hashing_greedy
+1212	Team Scores in Football Tournament	arrays_hashing_greedy
+1226	The Dining Philosophers	arrays_hashing_greedy
+1242	Web Crawler Multithreaded	arrays_hashing_greedy
+1264	Page Recommendations	arrays_hashing_greedy
+1270	All People Report to the Given Manager	arrays_hashing_greedy
+1285	Find the Start and End Number of Continuous Ranges	arrays_hashing_greedy
+1308	Running Total for Different Genders	arrays_hashing_greedy
+1321	Restaurant Growth	arrays_hashing_greedy
+1355	Activity Participants	arrays_hashing_greedy
+1440	Evaluate Boolean Expression	arrays_hashing_greedy
+1501	Countries You Can Safely Invest In	arrays_hashing_greedy
+1613	Find the Missing IDs	arrays_hashing_greedy
+1699	Number of Calls Between Two Persons	arrays_hashing_greedy
+1715	Count Apples and Oranges	arrays_hashing_greedy
+1744	Can You Eat Your Favorite Candy on Your Favorite Day?	arrays_hashing_greedy
+1783	Grand Slam Titles	arrays_hashing_greedy
+1811	Find Interview Candidates	arrays_hashing_greedy
+1831	Maximum Transaction Each Day	arrays_hashing_greedy
+1934	Confirmation Rate	arrays_hashing_greedy
+1949	Strong Friendship	arrays_hashing_greedy
+1990	Count the Number of Experiments	arrays_hashing_greedy
+2041	Accepted Candidates From the Interviews	arrays_hashing_greedy
+2051	The Category of Each Member in the Store	arrays_hashing_greedy
+2112	The Airport With the Most Traffic	arrays_hashing_greedy
+2142	The Number of Passengers in Each Bus I	arrays_hashing_greedy
+2159	Order Two Columns Independently	arrays_hashing_greedy
+2175	The Change in Global Rankings	arrays_hashing_greedy
+2238	Number of Times a Driver Was a Passenger	arrays_hashing_greedy
+2298	Tasks Count in the Weekend	arrays_hashing_greedy
+2346	Compute the Rank as a Percentage	arrays_hashing_greedy
+2372	Calculate the Influence of Each Salesperson	arrays_hashing_greedy
+2618	Check if Object Instance of Class	arrays_hashing_greedy
+2623	Memoize	arrays_hashing_greedy
+2624	Snail Traversal	arrays_hashing_greedy
+2625	Flatten Deeply Nested Array	arrays_hashing_greedy
+2627	Debounce	arrays_hashing_greedy
+2628	JSON Deep Equal	arrays_hashing_greedy
+2631	Group By	arrays_hashing_greedy
+2632	Curry	arrays_hashing_greedy
+2636	Promise Pool	arrays_hashing_greedy
+2637	Promise Time Limit	arrays_hashing_greedy
+2649	Nested Array Generator	arrays_hashing_greedy
+2676	Throttle	arrays_hashing_greedy
+2686	Immediate Food Delivery III	arrays_hashing_greedy
+2692	Make Object Immutable	arrays_hashing_greedy
+2693	Call Function with Custom Context	arrays_hashing_greedy
+2694	Event Emitter	arrays_hashing_greedy
+2700	Differences Between Two Objects	arrays_hashing_greedy
+2705	Compact Object	arrays_hashing_greedy
+2721	Execute Asynchronous Functions in Parallel	arrays_hashing_greedy
+2722	Join Two Arrays by ID	arrays_hashing_greedy
+2738	Count Occurrences in Text	arrays_hashing_greedy
+2754	Bind Function to Context	arrays_hashing_greedy
+2755	Deep Merge of Two Objects	arrays_hashing_greedy
+2757	Generate Circular Array Values	arrays_hashing_greedy
+2775	Undefined to Null	arrays_hashing_greedy
+2776	Convert Callback Based Function to Promise Based Function	arrays_hashing_greedy
+2777	Date Range Generator	arrays_hashing_greedy
+2795	Parallel Execution of Promises for Individual Results Retrieval	arrays_hashing_greedy
+2805	Custom Interval	arrays_hashing_greedy
+2820	Election Results	arrays_hashing_greedy
+2821	Delay the Resolution of Each Promise	arrays_hashing_greedy
+2823	Deep Object Filter	arrays_hashing_greedy
+2854	Rolling Average Steps	arrays_hashing_greedy
+2922	Market Analysis III	arrays_hashing_greedy
+2978	Symmetric Coordinates	arrays_hashing_greedy
+2986	Find Third Transaction	arrays_hashing_greedy
+2989	Class Performance	arrays_hashing_greedy
+2993	Friday Purchases I	arrays_hashing_greedy
+3055	Top Percentile Fraud	arrays_hashing_greedy
+3056	Snaps Analysis	arrays_hashing_greedy
+3058	Friends With No Mutual Friends	arrays_hashing_greedy
+3087	Find Trending Hashtags	arrays_hashing_greedy
+3089	Find Bursty Behavior	arrays_hashing_greedy
+3118	Friday Purchase III	arrays_hashing_greedy
+3124	Find Longest Calls	arrays_hashing_greedy
+3126	Server Utilization Time	arrays_hashing_greedy
+3166	Calculate Parking Fees and Duration	arrays_hashing_greedy
+3220	Odd and Even Transactions	arrays_hashing_greedy
+3262	Find Overlapping Shifts	arrays_hashing_greedy
+3278	Find Candidates for Data Scientist Position II	arrays_hashing_greedy
+3308	Find Top Performing Driver	arrays_hashing_greedy
+3428	Maximum and Minimum Sums of at Most Size K Subsequences	arrays_hashing_greedy
+3468	Find the Number of Copy Arrays	arrays_hashing_greedy
+3475	DNA Pattern Recognition	arrays_hashing_greedy
+3489	Zero Array Transformation IV	arrays_hashing_greedy
+3497	Analyze Subscription Conversion	arrays_hashing_greedy
+3520	Minimum Threshold for Inversion Pairs Count	arrays_hashing_greedy
+3540	Minimum Time to Visit All Houses	arrays_hashing_greedy
+3586	Find COVID Recovery Patients	arrays_hashing_greedy
+3595	Once Twice	arrays_hashing_greedy
+218	The Skyline Problem	arrays_hashing_greedy
+571	Find Median Given Frequency of Numbers	arrays_hashing_greedy
+601	Human Traffic of Stadium	arrays_hashing_greedy
+660	Remove 9	arrays_hashing_greedy
+972	Equal Rational Numbers	arrays_hashing_greedy
+1097	Game Play Analysis V	arrays_hashing_greedy
+1159	Market Analysis II	arrays_hashing_greedy
+1194	Tournament Winners	arrays_hashing_greedy
+1225	Report Contiguous Dates	arrays_hashing_greedy
+1336	Number of Transactions per Visit	arrays_hashing_greedy
+1369	Get the Second Most Recent Activity	arrays_hashing_greedy
+1591	Strange Printer II	arrays_hashing_greedy
+1635	Hopper Company Queries I	arrays_hashing_greedy
+1645	Hopper Company Queries II	arrays_hashing_greedy
+1651	Hopper Company Queries III	arrays_hashing_greedy
+1767	Find the Subtasks That Did Not Execute	arrays_hashing_greedy
+1892	Page Recommendations II	arrays_hashing_greedy
+1917	Leetcodify Friends Recommendations	arrays_hashing_greedy
+1919	Leetcodify Similar Friends	arrays_hashing_greedy
+1924	Erect the Fence II	arrays_hashing_greedy
+1938	Maximum Genetic Difference Query	arrays_hashing_greedy
+1956	Minimum Time For K Virus Variants to Spread	arrays_hashing_greedy
+1972	First and Last Call On the Same Day	arrays_hashing_greedy
+2004	The Number of Seniors and Juniors to Join the Company	arrays_hashing_greedy
+2010	The Number of Seniors and Juniors to Join the Company II	arrays_hashing_greedy
+2097	Valid Arrangement of Pairs	arrays_hashing_greedy
+2118	Build the Equation	arrays_hashing_greedy
+2153	The Number of Passengers in Each Bus II	arrays_hashing_greedy
+2173	Longest Winning Streak	arrays_hashing_greedy
+2183	Count Array Pairs Divisible by K	arrays_hashing_greedy
+2199	Finding the Topic of Each Post	arrays_hashing_greedy
+2362	Generate the Invoice	arrays_hashing_greedy
+2494	Merge Overlapping Events in the Same Hall	arrays_hashing_greedy
+2630	Memoize II	arrays_hashing_greedy
+2691	Immutability Helper	arrays_hashing_greedy
+2720	Popularity Percentage	arrays_hashing_greedy
+2756	Query Batching	arrays_hashing_greedy
+2991	Top Three Wineries	arrays_hashing_greedy
+2994	Friday Purchases II	arrays_hashing_greedy
+2995	Viewers Turned Streamers	arrays_hashing_greedy
+3049	Earliest Second to Mark Indices II	arrays_hashing_greedy
+3052	Maximize Items	arrays_hashing_greedy
+3103	Find Trending Hashtags II	arrays_hashing_greedy
+3214	Year on Year Growth Rate	arrays_hashing_greedy
+3236	CEO Subordinate Hierarchy	arrays_hashing_greedy
+3241	Time Taken to Mark All Nodes	arrays_hashing_greedy
+3245	Alternating Groups III	arrays_hashing_greedy
+3256	Maximum Value Sum by Placing Three Rooks I	arrays_hashing_greedy
+3257	Maximum Value Sum by Placing Three Rooks II	arrays_hashing_greedy
+3268	Find Overlapping Shifts II	arrays_hashing_greedy
+3273	Minimum Amount of Damage Dealt to Bob	arrays_hashing_greedy
+3352	Count K-Reducible Numbers Less Than N	arrays_hashing_greedy
+3357	Minimize the Maximum Adjacent Element Difference	arrays_hashing_greedy
+3359	Find Sorted Submatrices With Maximum Element at Most K	arrays_hashing_greedy
+3368	First Letter Capitalization	arrays_hashing_greedy
+3374	First Letter Capitalization II	arrays_hashing_greedy
+3384	Team Dominance by Pass Success	arrays_hashing_greedy
+3390	Longest Team Pass Streak	arrays_hashing_greedy
+3395	Subsequences with a Unique Middle Mode I	arrays_hashing_greedy
+3401	Find Circular Gift Exchange Chains	arrays_hashing_greedy
+3416	Subsequences with a Unique Middle Mode II	arrays_hashing_greedy
+3426	Manhattan Distances of All Arrangements of Pieces	arrays_hashing_greedy
+3435	Frequencies of Shortest Supersequences	arrays_hashing_greedy
+3444	Minimum Increments for Target Multiples in an Array	arrays_hashing_greedy
+3482	Analyze Organization Hierarchy	arrays_hashing_greedy
+3490	Count Beautiful Numbers	arrays_hashing_greedy
+3533	Concatenated Divisibility	arrays_hashing_greedy
+3538	Merge Operations for Minimum Travel Time	arrays_hashing_greedy
+3544	Subtree Inversion Sum	arrays_hashing_greedy
+3554	Find Category Recommendation Pairs	arrays_hashing_greedy
+3594	Minimum Time to Transport All Individuals	arrays_hashing_greedy
